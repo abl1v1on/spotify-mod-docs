@@ -1,0 +1,36 @@
+site_name: Spotify Мод
+site_description: Гайд по установке мода на Spotify
+site_author: abl1v1on
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+
+theme:
+  name: material
+  favicon: images/spotify_logo.png
+  logo: images/spotify_logo.png
+  palette:
+    - scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/brightness-7
+        name: Переключить в тёмный режим
+    - scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/brightness-4
+        name: Переключить в светлый режим
+  features:
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - search.share
+    - navigation.top
+    - content.code.copy
+    - navigation.footer
+
+nav:
+  - Перед началом установки: index.md
