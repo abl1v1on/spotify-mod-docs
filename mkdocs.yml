@@ -35,3 +35,4 @@ theme:
 nav:
   - Перед началом установки: index.md
   - Установка на iOS: iOS.md
+  - Установка на Android: Android.md
